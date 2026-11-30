@@ -2,40 +2,40 @@
   "repos": {
     "Aidoku-Community/sources@<default>": {
       "branch": "main",
-      "etag": "\"7e81b5a7fe04ab273c5e39aa870ca1ba7d6b7afbcf7eb8b99691e5d565982461\"",
-      "last_checked": "2026-11-30T07:34:55Z",
-      "last_sha": "c2fc2c0ed90e441354d6d9baca4a8d34e069a29c"
+      "etag": "\"3ef57199932cf9a1e4b6505d9682746ac5f85d859ed73ab457b6cdfe8e51a58c\"",
+      "last_checked": "2026-11-30T21:03:36Z",
+      "last_sha": "e388ba637b7460bd3646fec988052ed4e2a96691"
     },
     "Aidoku/Aidoku@<default>": {
       "branch": "main",
-      "etag": "\"c3391e37891e42101ed623f0f6027cf50bd96cd032c1dac6c01d021c23a58d42\"",
-      "last_checked": "2026-11-30T07:34:54Z",
-      "last_sha": "95d1468d599a154f03d6a1dd06bf839d3ff3f7bd"
+      "etag": "\"0c37da6360310ca861100c494f30f1dad476cbb717890f7018f4794ecfa27898\"",
+      "last_checked": "2026-11-30T21:03:34Z",
+      "last_sha": "40e3311a597e2debfb1b530da63b883248a68a04"
     },
     "SoCuul/SCInsta@<default>": {
       "branch": "main",
       "etag": "\"2fd4326d77adae2c47687e962a0599295eba859d9bc92295ceed72b920d0a335\"",
-      "last_checked": "2026-11-30T07:34:56Z",
+      "last_checked": "2026-11-30T21:03:37Z",
       "last_sha": "7bb71807190518ed45d21c716704c38e45a19253"
     },
     "TextureGroup/Texture@<default>": {
       "branch": "master",
       "etag": "\"e635104d3dcbbefa42e60d9cb0c154ffec958432fa6909ed6cd4f098229a043e\"",
-      "last_checked": "2026-11-30T07:34:56Z",
+      "last_checked": "2026-11-30T21:03:37Z",
       "last_sha": "d8aa8c796dd7770ea177989253ef1cf8878cd50a"
     },
     "alizahid/acorn@<default>": {
       "branch": "main",
       "etag": "\"aa23e64609b4dda42a11acb261ba8e66a6568809549253a17c1a578905e0d27b\"",
-      "last_checked": "2026-11-30T07:34:55Z",
+      "last_checked": "2026-11-30T21:03:36Z",
       "last_sha": "8abdc06deb364dde5d6c292a530ba586923b87fd"
     },
     "jobobby04/TachiyomiSY@<default>": {
       "branch": "master",
       "etag": "\"5fcd4823c5ea20e4b39444ea4ef5acd183678a128e5668dbe1efce7781ceae65\"",
-      "last_checked": "2026-11-30T07:34:54Z",
+      "last_checked": "2026-11-30T21:03:35Z",
       "last_sha": "5c77cad3039dc846943196beb97cba586d470efe"
     }
   },
-  "updated_at": "2026-11-30T07:34:56Z"
+  "updated_at": "2026-11-30T21:03:37Z"
 }
