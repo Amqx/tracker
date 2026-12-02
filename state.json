@@ -3,39 +3,39 @@
     "Aidoku-Community/sources@<default>": {
       "branch": "main",
       "etag": "\"3ef57199932cf9a1e4b6505d9682746ac5f85d859ed73ab457b6cdfe8e51a58c\"",
-      "last_checked": "2026-12-01T15:28:39Z",
+      "last_checked": "2026-12-02T13:43:05Z",
       "last_sha": "e388ba637b7460bd3646fec988052ed4e2a96691"
     },
     "Aidoku/Aidoku@<default>": {
       "branch": "main",
       "etag": "\"0c37da6360310ca861100c494f30f1dad476cbb717890f7018f4794ecfa27898\"",
-      "last_checked": "2026-12-01T15:28:36Z",
+      "last_checked": "2026-12-02T13:43:01Z",
       "last_sha": "40e3311a597e2debfb1b530da63b883248a68a04"
     },
     "SoCuul/SCInsta@<default>": {
       "branch": "main",
       "etag": "\"2fd4326d77adae2c47687e962a0599295eba859d9bc92295ceed72b920d0a335\"",
-      "last_checked": "2026-12-01T15:28:41Z",
+      "last_checked": "2026-12-02T13:43:06Z",
       "last_sha": "7bb71807190518ed45d21c716704c38e45a19253"
     },
     "TextureGroup/Texture@<default>": {
       "branch": "master",
       "etag": "\"e635104d3dcbbefa42e60d9cb0c154ffec958432fa6909ed6cd4f098229a043e\"",
-      "last_checked": "2026-12-01T15:28:42Z",
+      "last_checked": "2026-12-02T13:43:07Z",
       "last_sha": "d8aa8c796dd7770ea177989253ef1cf8878cd50a"
     },
     "alizahid/acorn@<default>": {
       "branch": "main",
       "etag": "\"cee143e551a9eb7b33edb9f42f5f65fc7218cc8f01d5f63b465be480120bf8fe\"",
-      "last_checked": "2026-12-01T15:28:40Z",
+      "last_checked": "2026-12-02T13:43:05Z",
       "last_sha": "5ee0b4c5db0cb66fdfea9de0950d298f4ec74398"
     },
     "jobobby04/TachiyomiSY@<default>": {
       "branch": "master",
-      "etag": "\"5fcd4823c5ea20e4b39444ea4ef5acd183678a128e5668dbe1efce7781ceae65\"",
-      "last_checked": "2026-12-01T15:28:37Z",
-      "last_sha": "5c77cad3039dc846943196beb97cba586d470efe"
+      "etag": "\"39279072bdf2752271d1262eb4abf6903ce5857089e3656affecf68e68cfc28b\"",
+      "last_checked": "2026-12-02T13:43:04Z",
+      "last_sha": "95bd98f863c55f37b2cc44feec74c521909bfc8d"
     }
   },
-  "updated_at": "2026-12-01T15:28:42Z"
+  "updated_at": "2026-12-02T13:43:07Z"
 }
