@@ -2,40 +2,40 @@
   "repos": {
     "Aidoku-Community/sources@<default>": {
       "branch": "main",
-      "etag": "\"3ef57199932cf9a1e4b6505d9682746ac5f85d859ed73ab457b6cdfe8e51a58c\"",
-      "last_checked": "2026-12-03T17:58:35Z",
-      "last_sha": "e388ba637b7460bd3646fec988052ed4e2a96691"
+      "etag": "\"bd6ce88d252d37b7039386c9d02d7ed8e4bc973e039ed67513e890a086a23bbe\"",
+      "last_checked": "2026-12-04T10:10:35Z",
+      "last_sha": "621a7128410a93e1f30952e7fe8f908ff0878ebd"
     },
     "Aidoku/Aidoku@<default>": {
       "branch": "main",
       "etag": "\"0c37da6360310ca861100c494f30f1dad476cbb717890f7018f4794ecfa27898\"",
-      "last_checked": "2026-12-03T17:58:33Z",
+      "last_checked": "2026-12-04T10:10:33Z",
       "last_sha": "40e3311a597e2debfb1b530da63b883248a68a04"
     },
     "SoCuul/SCInsta@<default>": {
       "branch": "main",
       "etag": "\"2fd4326d77adae2c47687e962a0599295eba859d9bc92295ceed72b920d0a335\"",
-      "last_checked": "2026-12-03T17:58:37Z",
+      "last_checked": "2026-12-04T10:10:37Z",
       "last_sha": "7bb71807190518ed45d21c716704c38e45a19253"
     },
     "TextureGroup/Texture@<default>": {
       "branch": "master",
       "etag": "\"e635104d3dcbbefa42e60d9cb0c154ffec958432fa6909ed6cd4f098229a043e\"",
-      "last_checked": "2026-12-03T17:58:37Z",
+      "last_checked": "2026-12-04T10:10:37Z",
       "last_sha": "d8aa8c796dd7770ea177989253ef1cf8878cd50a"
     },
     "alizahid/acorn@<default>": {
       "branch": "main",
       "etag": "\"cee143e551a9eb7b33edb9f42f5f65fc7218cc8f01d5f63b465be480120bf8fe\"",
-      "last_checked": "2026-12-03T17:58:36Z",
+      "last_checked": "2026-12-04T10:10:36Z",
       "last_sha": "5ee0b4c5db0cb66fdfea9de0950d298f4ec74398"
     },
     "jobobby04/TachiyomiSY@<default>": {
       "branch": "master",
-      "etag": "\"7daaee7b5a5991cb909643994470c1d1a065aa1874e92eb94826dbce72da554b\"",
-      "last_checked": "2026-12-03T17:58:34Z",
-      "last_sha": "dc7fe8dedb6af498ca61a31a8d174f20699a1bf6"
+      "etag": "\"6b3f84fcbc2ec13611c6fdb7e05a04b0dd72a1e8d8361f4ec50c6c58f9058071\"",
+      "last_checked": "2026-12-04T10:10:34Z",
+      "last_sha": "07abbcdf898f94085920836ea1a40d08bc112252"
     }
   },
-  "updated_at": "2026-12-03T17:58:37Z"
+  "updated_at": "2026-12-04T10:10:37Z"
 }
