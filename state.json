@@ -2,40 +2,40 @@
   "repos": {
     "Aidoku-Community/sources@<default>": {
       "branch": "main",
-      "etag": "\"bb551de87368d522346779aa80e1977fbeac566201220e1d523c4e091dd3b84b\"",
-      "last_checked": "2026-12-14T06:15:20Z",
-      "last_sha": "3fd089a3161662152785f5780c4cfce0d8a46d4c"
+      "etag": "\"0d4994d4fc1a8b11f4d0f04a8712ad7942db98c4ee8c4d4ba989092d8a85961f\"",
+      "last_checked": "2026-12-15T04:47:52Z",
+      "last_sha": "b46552e37b0bac0520233daffbca1ce94afd3723"
     },
     "Aidoku/Aidoku@<default>": {
       "branch": "main",
       "etag": "\"3dc5a99ba44195434ed1dcf1f5fdca323937915f7dcd5b89640c9072080cde37\"",
-      "last_checked": "2026-12-14T06:15:18Z",
+      "last_checked": "2026-12-15T04:47:51Z",
       "last_sha": "d30cb17f73b51d6983d6e6d6ff6baf445c02616f"
     },
     "SoCuul/SCInsta@<default>": {
       "branch": "main",
       "etag": "\"2fd4326d77adae2c47687e962a0599295eba859d9bc92295ceed72b920d0a335\"",
-      "last_checked": "2026-12-14T06:15:21Z",
+      "last_checked": "2026-12-15T04:47:53Z",
       "last_sha": "7bb71807190518ed45d21c716704c38e45a19253"
     },
     "TextureGroup/Texture@<default>": {
       "branch": "master",
       "etag": "\"e635104d3dcbbefa42e60d9cb0c154ffec958432fa6909ed6cd4f098229a043e\"",
-      "last_checked": "2026-12-14T06:15:21Z",
+      "last_checked": "2026-12-15T04:47:54Z",
       "last_sha": "d8aa8c796dd7770ea177989253ef1cf8878cd50a"
     },
     "alizahid/acorn@<default>": {
       "branch": "main",
       "etag": "\"cee143e551a9eb7b33edb9f42f5f65fc7218cc8f01d5f63b465be480120bf8fe\"",
-      "last_checked": "2026-12-14T06:15:20Z",
+      "last_checked": "2026-12-15T04:47:53Z",
       "last_sha": "5ee0b4c5db0cb66fdfea9de0950d298f4ec74398"
     },
     "jobobby04/TachiyomiSY@<default>": {
       "branch": "master",
       "etag": "\"d0274043798ff4163e0860eff8a26ee0ee7378d3cd4f509b0f6c0060b55e1704\"",
-      "last_checked": "2026-12-14T06:15:19Z",
+      "last_checked": "2026-12-15T04:47:51Z",
       "last_sha": "a20b9e833b63896f7e471268f8f6717fa7707e08"
     }
   },
-  "updated_at": "2026-12-14T06:15:21Z"
+  "updated_at": "2026-12-15T04:47:54Z"
 }
