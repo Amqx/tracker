@@ -3,39 +3,39 @@
     "Aidoku-Community/sources@<default>": {
       "branch": "main",
       "etag": "\"567bb957ba1a635a6c08cd2d4bec0cc5723bbffc8a66831cb85b3075d638695f\"",
-      "last_checked": "2026-12-25T05:46:41Z",
+      "last_checked": "2026-12-25T15:35:48Z",
       "last_sha": "e736b4e3d2ee4f6a64ec24b83d2f830bb7afd1a8"
     },
     "Aidoku/Aidoku@<default>": {
       "branch": "main",
       "etag": "\"9399baeb2617e56804ed194724677883da345572aa6a6881eed51d00c9d80378\"",
-      "last_checked": "2026-12-25T05:46:39Z",
+      "last_checked": "2026-12-25T15:35:47Z",
       "last_sha": "e3593bb988e21d6667f93f1f10eddfbd1af67ae9"
     },
     "SoCuul/SCInsta@<default>": {
       "branch": "main",
       "etag": "\"2fd4326d77adae2c47687e962a0599295eba859d9bc92295ceed72b920d0a335\"",
-      "last_checked": "2026-12-25T05:46:42Z",
+      "last_checked": "2026-12-25T15:35:49Z",
       "last_sha": "7bb71807190518ed45d21c716704c38e45a19253"
     },
     "TextureGroup/Texture@<default>": {
       "branch": "master",
       "etag": "\"e635104d3dcbbefa42e60d9cb0c154ffec958432fa6909ed6cd4f098229a043e\"",
-      "last_checked": "2026-12-25T05:46:43Z",
+      "last_checked": "2026-12-25T15:35:50Z",
       "last_sha": "d8aa8c796dd7770ea177989253ef1cf8878cd50a"
     },
     "alizahid/acorn@<default>": {
       "branch": "main",
       "etag": "\"19a127adea14962db7f13b8da40bec441d6588159ec3cbe70af72d480c61cb50\"",
-      "last_checked": "2026-12-25T05:46:42Z",
+      "last_checked": "2026-12-25T15:35:49Z",
       "last_sha": "e08c3ae400e88770ac5ad9a3cc1423b4b1a1a2de"
     },
     "jobobby04/TachiyomiSY@<default>": {
       "branch": "master",
       "etag": "\"3a211d3eb5193294f3b0190e023c2cefd0c7aca2ee346bcc2e84edc10ba570c3\"",
-      "last_checked": "2026-12-25T05:46:40Z",
+      "last_checked": "2026-12-25T15:35:47Z",
       "last_sha": "0f979d59a5a105a146cda250ae055adf346bdee7"
     }
   },
-  "updated_at": "2026-12-25T05:46:43Z"
+  "updated_at": "2026-12-25T15:35:50Z"
 }
