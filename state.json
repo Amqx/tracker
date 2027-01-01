@@ -2,40 +2,40 @@
   "repos": {
     "Aidoku-Community/sources@<default>": {
       "branch": "main",
-      "etag": "\"2e73b4dfa641a4bb07b171d2def44931f647aac1aa99d7730d77a8f4053f7840\"",
-      "last_checked": "2027-01-01T01:18:08Z",
-      "last_sha": "5642a71d7f1802517bed48e24e72dff4dc343445"
+      "etag": "\"598e24ac3dd892edfb8c2fe121a4530b3b8b72633ba91ea9bd5f273f4b3b8cf7\"",
+      "last_checked": "2027-01-01T12:25:31Z",
+      "last_sha": "bbf614ea05fe3580ed02783ca08c5ea760a3d98b"
     },
     "Aidoku/Aidoku@<default>": {
       "branch": "main",
       "etag": "\"463bfcb2e4035f66fdc5602fbf7272cde92e9aeff2011afcf59f912b4a22af15\"",
-      "last_checked": "2027-01-01T01:18:07Z",
+      "last_checked": "2027-01-01T12:25:29Z",
       "last_sha": "a022832f1f73a7e8c50cdedb0402013dc21cc66f"
     },
     "SoCuul/SCInsta@<default>": {
       "branch": "main",
       "etag": "\"2fd4326d77adae2c47687e962a0599295eba859d9bc92295ceed72b920d0a335\"",
-      "last_checked": "2027-01-01T01:18:09Z",
+      "last_checked": "2027-01-01T12:25:32Z",
       "last_sha": "7bb71807190518ed45d21c716704c38e45a19253"
     },
     "TextureGroup/Texture@<default>": {
       "branch": "master",
       "etag": "\"e635104d3dcbbefa42e60d9cb0c154ffec958432fa6909ed6cd4f098229a043e\"",
-      "last_checked": "2027-01-01T01:18:10Z",
+      "last_checked": "2027-01-01T12:25:33Z",
       "last_sha": "d8aa8c796dd7770ea177989253ef1cf8878cd50a"
     },
     "alizahid/acorn@<default>": {
       "branch": "main",
       "etag": "\"19a127adea14962db7f13b8da40bec441d6588159ec3cbe70af72d480c61cb50\"",
-      "last_checked": "2027-01-01T01:18:09Z",
+      "last_checked": "2027-01-01T12:25:31Z",
       "last_sha": "e08c3ae400e88770ac5ad9a3cc1423b4b1a1a2de"
     },
     "jobobby04/TachiyomiSY@<default>": {
       "branch": "master",
       "etag": "\"3a211d3eb5193294f3b0190e023c2cefd0c7aca2ee346bcc2e84edc10ba570c3\"",
-      "last_checked": "2027-01-01T01:18:07Z",
+      "last_checked": "2027-01-01T12:25:30Z",
       "last_sha": "0f979d59a5a105a146cda250ae055adf346bdee7"
     }
   },
-  "updated_at": "2027-01-01T01:18:10Z"
+  "updated_at": "2027-01-01T12:25:33Z"
 }
